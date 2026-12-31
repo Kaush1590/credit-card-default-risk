@@ -98,7 +98,7 @@ credit-card-default-risk/
 │   ├── model_card.md         # Model governance, SHAP, & fairness audit
 │   ├── DATASET_SUMMARY.md    # Data dictionary & schema summary
 │   ├── ASSUMPTIONS.md        # Financial, modeling, & data assumptions
-│   └── evidence/             # Verification screenshots (Weeks 1–4)
+│   └── evidence/             # Verification screenshots
 └── README.md
 ```
 

@@ -12,7 +12,7 @@
 ---
 
 ## 2. Data Cleaning & Normalization
-During ingestion (`01_eda_cleaning.ipynb`), the raw dataset was standardized and validated:
+During ingestion (`eda_cleaning.ipynb`), the raw dataset was standardized and validated:
 * **Column Standardization:** Renamed `PAY_0` to `pay_1` for consistency with `bill_amt1` and `pay_amt1` (September 2005).
 * **Categorical Consolidation:**
   * `education`: Undocumented codes `0`, `5`, and `6` were consolidated into `4` (`Others`).
