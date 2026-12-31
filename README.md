@@ -130,5 +130,5 @@ credit-card-default-risk/
 
 ## Additional Documentation
 * [Model Card](docs/model_card.md)
-* [Dataset Summary & Data Dictionary](docs/DATASET_SUMMARY.md)
-* [Assumptions & Methodology](docs/ASSUMPTIONS.md)
+* [Dataset Summary & Data Dictionary](docs/dataset_summary.md)
+* [Assumptions & Methodology](docs/assumptions.md)
